@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["PFBFJV3F25.com.movahub.ios"],
+        "components": [
+          { "/": "/redefinir-senha/*", "comment": "Link do e-mail de nova senha" },
+          { "/": "/redefinir-senha", "comment": "Link do e-mail de nova senha" }
+        ]
+      }
+    ]
+  }
+}
